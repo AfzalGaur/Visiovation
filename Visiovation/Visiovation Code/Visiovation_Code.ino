@@ -3,11 +3,11 @@
 #include <HTTPClient.h>
 
 // ======== WiFi Credentials ========
-const char* ssid = "AG";
-const char* password = "a119xwoo";
+const char* ssid = "WiFi";
+const char* password = "Password";
 
 // ======== Flask Server URL ========
-String serverUrl = "http://10.97.207.128:5000/upload";  // update if IP changes
+String serverUrl = "http://Flask Server IP/upload";  // update if IP changes
 
 // ======== Camera configuration (AI Thinker model) ========
 #define PWDN_GPIO_NUM     32
