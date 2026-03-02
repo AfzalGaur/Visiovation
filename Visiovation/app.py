@@ -6,7 +6,7 @@ import io
 app = Flask(__name__)
 
 
-GEMINI_API_KEY = "AIzaSyAF91Zt7ZzND-Ml7yjTUyG5agl5h1oU5R0"
+GEMINI_API_KEY = "Your Key"
 genai.configure(api_key=GEMINI_API_KEY)
 
 # Use the latest multimodal model for image understanding
@@ -67,3 +67,4 @@ def upload():
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
+
